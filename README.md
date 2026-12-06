@@ -5,27 +5,43 @@
 
 # Hi, I’m Alok
 
-I build free tools for the SEO work I do every day, from checking published backlinks to finding internal links and diagnosing crawl issues. I also use AI to build websites and automate repetitive work.
+I work across on-page, off-page, and technical SEO. That includes improving page content and internal links, planning backlink outreach, and fixing crawl and indexing issues. I also work on AI SEO, focusing on how websites appear in AI-powered search and answers.
+
+I build free tools for the SEO tasks I run into at work. I also use AI to automate repetitive workflows and build websites, including my WordPress portfolio, AlokBlog.
 
 [AlokBlog](https://alokblog.com/) · [Codex case study](https://titancodes.com/blog/ai-website-development-with-codex/) · [LinkedIn](https://www.linkedin.com/in/alokrokz007/)
 
 ## Featured Projects
 
-[![Backlink Intelligence — evaluate backlink prospects](assets/card-backlink-intelligence.svg)](https://github.com/alok-vibe-code/backlink-intelligence)
+[![Backlink Intelligence — Find where a backlink fits](assets/card-backlink-intelligence.svg)](https://alokblog.com/tools/backlink-intelligence/)
 
-[Backlink Intelligence source](https://github.com/alok-vibe-code/backlink-intelligence). An open-source Python toolkit for evaluating prospects, finding link placements, and monitoring published links.
+Enter the article URL and the page you want to link to, with optional anchor text. The analyzer looks for a passage where the link would help the reader and suggests how to add it. It flags suggestions that need editorial review and tells you when it finds no suitable placement.
 
-[![Technical SEO Audit — find crawl and on-page issues](assets/card-technical-seo-audit.svg)](https://alokblog.com/tools/technical-seo-audit/)
+[Try the analyzer](https://alokblog.com/tools/backlink-intelligence/) · [Source](https://github.com/alok-vibe-code/backlink-intelligence)
 
-[Run a free audit](https://alokblog.com/tools/technical-seo-audit/) · [Technical SEO Audit source](https://github.com/alok-vibe-code/technical-seo-audit). Check up to 60 URLs and export the findings as a PDF or CSV.
+[![Technical SEO Audit — Find crawl and on-page issues](assets/card-technical-seo-audit.svg)](https://alokblog.com/tools/technical-seo-audit/)
 
-[![Backlink Placement Verifier — check a published backlink](assets/card-backlink-placement-verifier.svg)](https://alokblog.com/tools/backlink-placement-verifier/)
+Enter a homepage URL to check up to 60 public pages. Review crawl and indexing settings, missing titles or descriptions, broken internal links, and other technical issues. The report shows which pages are affected, what the tool found, and how to fix each issue. Download it as a PDF or CSV.
 
-[Verify a backlink](https://alokblog.com/tools/backlink-placement-verifier/) · [Backlink Placement Verifier source](https://github.com/alok-vibe-code/backlink-placement-verifier). Confirm the anchor text, destination, and link attributes.
+[Run a free audit](https://alokblog.com/tools/technical-seo-audit/) · [Source](https://github.com/alok-vibe-code/technical-seo-audit)
 
-[![Internal Link Opportunity Finder — find pages that could link to yours](assets/card-internal-link-opportunity-finder.svg)](https://alokblog.com/tools/internal-link-opportunity-finder/)
+[![Backlink Placement Verifier — Check a published backlink](assets/card-backlink-placement-verifier.svg)](https://alokblog.com/tools/backlink-placement-verifier/)
 
-[Find internal link opportunities](https://alokblog.com/tools/internal-link-opportunity-finder/) · [Internal Link Opportunity Finder source](https://github.com/alok-vibe-code/internal-link-opportunity-finder). See which articles already link to your page and which passages could work.
+Enter the published article URL, the expected destination, and optionally the expected anchor text. See whether the same link uses the right words and leads to the right page. The tool shows the actual anchor, any redirect, and whether the link is marked `nofollow`, `sponsored`, or `ugc`.
+
+[Verify a backlink](https://alokblog.com/tools/backlink-placement-verifier/) · [Source](https://github.com/alok-vibe-code/backlink-placement-verifier)
+
+[![Internal Link Opportunity Finder — Find pages that could link to yours](assets/card-internal-link-opportunity-finder.svg)](https://alokblog.com/tools/internal-link-opportunity-finder/)
+
+Enter your blog URL, the page you want to promote, and your preferred anchor text. The finder scans existing posts, highlights passages where a link could fit, and lists posts that already link to the page.
+
+[Find internal link opportunities](https://alokblog.com/tools/internal-link-opportunity-finder/) · [Source](https://github.com/alok-vibe-code/internal-link-opportunity-finder)
+
+[![Bulk Domain Checker — Spot domains you haven’t used](assets/card-bulk-domain-checker.svg)](https://alokblog.com/tools/bulk-domain-checker/)
+
+Paste a list of domains or URLs and, if you have one, your list of sites already used for outreach. The checker identifies new domains, previously used domains, and invalid entries. Copy the new domains or download a CSV. The comparison runs in your browser.
+
+[Check a list of domains](https://alokblog.com/tools/bulk-domain-checker/) · [Source](https://github.com/alok-vibe-code/bulk-domain-checker)
 
 **[Browse all free SEO tools](https://alokblog.com/tools/)**
 

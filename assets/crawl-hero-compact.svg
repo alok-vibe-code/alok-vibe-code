@@ -11,11 +11,9 @@
 @media(prefers-color-scheme:dark){.frame{fill:#162321;stroke:#3d5350}.surface{fill:#1b302c;stroke:#3d5350}.ink{fill:#f2f9f4}.muted{fill:#bfdbd1}.teal{fill:#82e8ce}.wire{stroke:#608a80}.node{fill:#213b35;stroke:#70c9b6}.grid{fill:#84b7aa;opacity:.28}.scan{stroke:#79ebce}.pulse{fill:#79ebce;stroke:#1b302c}.finding{fill:#ffc76b;stroke:#fee0a8}.beacon{stroke:#ffbf57}}
 @media(prefers-reduced-motion:reduce){.scan,.beacon,.pulse{display:none}}
 </style><rect class="frame" x="0.5" y="0.5" width="559" height="607" rx="23"/>
-    <path d="M32 50h22" stroke="#bc7015" stroke-width="3" stroke-linecap="round"/>
-    <text x="64" y="56" class="teal" font-size="18" font-weight="700" font-family="ui-monospace,Consolas,monospace">ALOKBLOG / OPEN SOURCE</text>
-    <text x="32" y="129" class="ink" font-size="53" font-weight="750" font-family="system-ui,Segoe UI,Arial,sans-serif">Alok Kumar</text>
-    <text x="32" y="176" class="ink" font-size="30" font-weight="650" font-family="system-ui,Segoe UI,Arial,sans-serif">Free tools for SEO work</text>
-    <text x="32" y="212" class="muted" font-size="19" font-weight="500" font-family="system-ui,Segoe UI,Arial,sans-serif">SEO automation · AI-assisted development</text>
+    <text x="32" y="101" class="ink" font-size="53" font-weight="750" font-family="system-ui,Segoe UI,Arial,sans-serif">Alok Kumar</text>
+    <text x="32" y="148" class="ink" font-size="30" font-weight="650" font-family="system-ui,Segoe UI,Arial,sans-serif">Free tools for SEO work</text>
+    <text x="32" y="184" class="muted" font-size="19" font-weight="500" font-family="system-ui,Segoe UI,Arial,sans-serif">SEO automation · AI-assisted development</text>
     <g transform="translate(29 249) scale(1.19)">
     <rect class="surface" x="0.5" y="0.5" width="420" height="280" rx="21"/>
     <defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle class="grid" cx="2" cy="2" r="1.2"/></pattern></defs>
