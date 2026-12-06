@@ -1,0 +1,58 @@
+name: Update contribution snake
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: contribution-snake
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate themed SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: alok-vibe-code
+          outputs: |
+            dist/contribution-snake.svg?palette=github-light&color_snake=%23087569&color_dots=%23edf0e9,%23b1ded0,%2374bfaa,%23c39542,%239a620c
+            dist/contribution-snake-dark.svg?palette=github-dark&color_snake=%2378e3c7&color_dots=%23283430,%233e7468,%2361aa95,%23dcab55,%23ffc575
+      - name: Publish generated assets
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          for file in dist/contribution-snake.svg dist/contribution-snake-dark.svg; do
+            test -s "$file"
+            grep -q '<svg' "$file"
+          done
+          output="$(mktemp -d)"
+          git -C "$output" init -b profile-activity
+          git -C "$output" remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          auth="$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)"
+          echo "::add-mask::$auth"
+          export GIT_CONFIG_COUNT=1
+          export GIT_CONFIG_KEY_0="http.$GITHUB_SERVER_URL/.extraheader"
+          export GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $auth"
+          if git -C "$output" ls-remote --exit-code --heads origin profile-activity > /dev/null; then
+            git -C "$output" fetch --depth=1 origin profile-activity
+            git -C "$output" reset --hard FETCH_HEAD
+          else
+            status=$?
+            test "$status" -eq 2
+          fi
+          cp dist/contribution-snake*.svg "$output/"
+          git -C "$output" add contribution-snake.svg contribution-snake-dark.svg
+          if git -C "$output" diff --cached --quiet; then
+            exit 0
+          fi
+          git -C "$output" -c 'user.name=github-actions[bot]' \
+            -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
+            commit -m "Update contribution snake images"
+          git -C "$output" push origin HEAD:refs/heads/profile-activity
