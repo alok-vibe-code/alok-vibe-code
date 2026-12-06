@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="104" viewBox="0 0 520 104"><title>Backlink Placement Verifier</title><style>
+    .frame{fill:#fbf8ef;stroke:#d9e0d4}.ink{fill:#142e2b}.muted{fill:#365750}.tile{fill:#eceee3}.accent{stroke:#205d8b}
+    @media(prefers-color-scheme:dark){.frame{fill:#1a2a27;stroke:#425f56}.ink{fill:#f1f8f4}.muted{fill:#bedaD1}.tile{fill:#263f38}.accent{stroke:#a6ebd8}}</style>
+    <rect class="frame" x=".5" y=".5" width="519" height="103" rx="16"/>
+    <rect class="tile" x="17" y="21" width="61" height="61" rx="13"/>
+    <path d="M47 32l16 7v12c0 10-9 17-16 21-7-4-16-11-16-21V39z M39 51l6 6 11-13" class="accent" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="94" y="48" class="ink" font-size="25" font-weight="700" font-family="system-ui,Segoe UI,Arial,sans-serif">Backlink Placement Verifier</text>
+    <text x="95" y="74" class="muted" font-size="16" font-weight="500" font-family="system-ui,Segoe UI,Arial,sans-serif">Check a published backlink</text>
+    <path class="accent" d="M475 58l15-15m-9 0h9v9" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>

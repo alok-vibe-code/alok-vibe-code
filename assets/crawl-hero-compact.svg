@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 608" width="560" height="608" role="img">
+    <title>Alok Kumar — free tools for SEO work</title><desc>A teal pulse traces a site crawl from the homepage to a finding.</desc>
+    <style>
+.frame{fill:#fbf8ef;stroke:#d9e0d4}.surface{fill:#ffffff;stroke:#d9e0d4}
+.ink{fill:#142e2b}.muted{fill:#365750}.teal{fill:#096a5c}
+.wire{fill:none;stroke:#87a69e;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.node{fill:#ffffff;stroke:#297b6e;stroke-width:2.5}.finding{fill:#f6bd55;stroke:#854809;stroke-width:2}
+.grid{fill:#8ca9a2;opacity:.27}.pulse{fill:#008578;stroke:#fff;stroke-width:2}.scan{fill:none;stroke:#09a28b;stroke-width:4;stroke-linecap:round;stroke-dasharray:28 760;animation:crawl 5s linear infinite}.beacon{fill:none;stroke:#ac6414;stroke-width:2;animation:signal 5s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes crawl{from{stroke-dashoffset:0}to{stroke-dashoffset:-788}}
+@keyframes signal{0%,37%,66%,100%{opacity:0;transform:scale(1)}48%{opacity:.56;transform:scale(1)}61%{opacity:0;transform:scale(2.1)}}
+@media(prefers-color-scheme:dark){.frame{fill:#162321;stroke:#3d5350}.surface{fill:#1b302c;stroke:#3d5350}.ink{fill:#f2f9f4}.muted{fill:#bfdbd1}.teal{fill:#82e8ce}.wire{stroke:#608a80}.node{fill:#213b35;stroke:#70c9b6}.grid{fill:#84b7aa;opacity:.28}.scan{stroke:#79ebce}.pulse{fill:#79ebce;stroke:#1b302c}.finding{fill:#ffc76b;stroke:#fee0a8}.beacon{stroke:#ffbf57}}
+@media(prefers-reduced-motion:reduce){.scan,.beacon,.pulse{display:none}}
+</style><rect class="frame" x="0.5" y="0.5" width="559" height="607" rx="23"/>
+    <path d="M32 50h22" stroke="#bc7015" stroke-width="3" stroke-linecap="round"/>
+    <text x="64" y="56" class="teal" font-size="18" font-weight="700" font-family="ui-monospace,Consolas,monospace">ALOKBLOG / OPEN SOURCE</text>
+    <text x="32" y="129" class="ink" font-size="53" font-weight="750" font-family="system-ui,Segoe UI,Arial,sans-serif">Alok Kumar</text>
+    <text x="32" y="176" class="ink" font-size="30" font-weight="650" font-family="system-ui,Segoe UI,Arial,sans-serif">Free tools for SEO work</text>
+    <text x="32" y="212" class="muted" font-size="19" font-weight="500" font-family="system-ui,Segoe UI,Arial,sans-serif">SEO automation · AI-assisted development</text>
+    <g transform="translate(29 249) scale(1.19)">
+    <rect class="surface" x="0.5" y="0.5" width="420" height="280" rx="21"/>
+    <defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle class="grid" cx="2" cy="2" r="1.2"/></pattern></defs>
+    <rect x="18" y="55" width="384" height="204" rx="12" fill="url(#grid)"/>
+    <text x="22" y="35" class="ink" font-size="19" font-weight="600" font-family="system-ui,Segoe UI,Arial,sans-serif">Site crawl</text>
+    <path class="wire" d="M50 137 H123 Q139 137 139 153 V172 Q139 187 155 187 H237 Q251 187 251 171 V104 Q251 88 267 88 H368 M139 146 V92 Q139 78 155 78 H189 M251 186 H330 Q345 186 345 201 V218"/>
+    <path class="scan" d="M50 137 H123 Q139 137 139 153 V172 Q139 187 155 187 H237 Q251 187 251 171 V104 Q251 88 267 88 H368"/>
+    <circle class="pulse" r="5"><animateMotion dur="5s" repeatCount="indefinite" path="M50 137 H123 Q139 137 139 153 V172 Q139 187 155 187 H237 Q251 187 251 171 V104 Q251 88 267 88 H368" keyTimes="0;0.78;1" keyPoints="0;1;1" calcMode="linear"/></circle>
+    <g class="node"><rect x="35" y="122" width="30" height="30" rx="7"/><rect x="176" y="65" width="26" height="26" rx="6"/><rect x="195" y="174" width="26" height="26" rx="6"/><rect x="332" y="206" width="26" height="26" rx="6"/></g>
+    <path d="M43 143v-9l7-5 7 5v9z M183 73h12m-12 5h10m7 105h12m-12 5h10m126 28h12m-12 5h10" class="wire" style="stroke-width:1.5"/>
+    <circle class="beacon" cx="368" cy="88" r="11"/>
+    <circle class="finding" cx="368" cy="88" r="13"/>
+    <path d="M368 82v7m0 4h.1" fill="none" stroke="#503008" stroke-width="2" stroke-linecap="round"/>
+    <text x="35" y="174" class="muted" font-size="15" font-weight="500" font-family="ui-monospace,Consolas,monospace">Home</text>
+    <text x="149" y="56" class="muted" font-size="15" font-weight="500" font-family="ui-monospace,Consolas,monospace">Services</text>
+    <text x="177" y="224" class="muted" font-size="15" font-weight="500" font-family="ui-monospace,Consolas,monospace">Articles</text>
+
+    <text x="310" y="253" class="muted" font-size="15" font-weight="500" font-family="ui-monospace,Consolas,monospace">Tools</text>
+    <text x="308" y="125" class="muted" font-size="15" font-weight="500" font-family="ui-monospace,Consolas,monospace">Review</text>
+    </g></svg>
