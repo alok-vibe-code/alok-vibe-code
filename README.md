@@ -1,75 +1,66 @@
-# Hi, I'm Alok 👋
+![Alok Kumar — SEO tools and AI-assisted development](assets/profile-banner.png)
 
-I work across **SEO, outreach, automation, AI tools, and digital growth**, with a growing focus on **Agentic AI, AI engineering, practical automation, and open-source resources**.
+# Hi, I’m Alok
 
-I'm interested in building useful systems that combine technical execution with real business and marketing use cases.
+I’m an SEO specialist. I build free tools for tasks I run into at work, like checking published backlinks, finding internal link opportunities, and spotting technical SEO issues. I also use AI to build websites and automate repetitive work.
 
-## 🚀 What I'm Working On
+<p>
+  <a href="https://alokblog.com/tools/"><img src="assets/seo-tools.png" width="166" alt="Try the free SEO tools"></a>
+  <a href="https://titancodes.com/blog/ai-website-development-with-codex/"><img src="assets/codex-case-study.png" width="199" alt="Read the Codex case study"></a>
+  <a href="https://www.linkedin.com/in/alokrokz007/"><img src="assets/linkedin.png" width="157" alt="Connect on LinkedIn"></a>
+</p>
 
-- Exploring **Agentic AI** and AI agent workflows
-- Learning and experimenting with **MCP, multi-agent systems, RAG, and AI automation**
-- Building practical **SEO and outreach automation tools**
-- Curating open-source technical resources through **Titan Codes**
-- Exploring **Data Science, AI, and Cybersecurity**
+## Featured Projects
 
-## ⭐ Featured Project
+### Backlink Intelligence
 
-### [Awesome Agentic AI](https://github.com/Titan-Codes-Official/awesome-agentic-ai)
+An open-source Python toolkit for evaluating backlink prospects, finding link placements, and monitoring published links.
 
-A curated collection of **Agentic AI resources** including:
+[View source](https://github.com/alok-vibe-code/backlink-intelligence)
 
-- AI agent frameworks and SDKs
-- Agentic AI courses and tutorials
-- Hands-on AI agent projects
-- MCP and multi-agent resources
-- RAG and memory tools
-- Evaluation and observability resources
-- AI agent security and guardrails
-- Research papers and benchmarks
-- Production-readiness guidance
+### Technical SEO Audit
 
-Maintained through [Titan Codes](https://titancodes.com/).
+Scan up to 60 public URLs for crawl, indexing, and on-page issues, then download the findings as a PDF or CSV.
 
-## 🧠 Areas I'm Exploring
+[Try the audit](https://alokblog.com/tools/technical-seo-audit/) · [View source](https://github.com/alok-vibe-code/technical-seo-audit)
 
-- Agentic AI
-- AI Agents
-- Model Context Protocol (MCP)
-- Multi-Agent Systems
-- Retrieval-Augmented Generation (RAG)
-- AI Automation
-- Python
-- Data Science
-- Cybersecurity
-- SEO Automation
-- Link Building & Outreach
+![Illustrated walkthrough of a real AlokBlog audit, from entering the homepage URL to reviewing findings and downloading a PDF](assets/technical-seo-audit-demo.gif)
 
-## 🛠️ Upcoming Projects
+*In this audit, the tool checked 37 AlokBlog URLs, flagged four pages without meta descriptions, and exported a PDF report.*
 
-I'm planning to publish more practical repositories around:
+### Backlink Placement Verifier
 
-- Agentic AI learning roadmaps
-- AI agent projects
-- SEO automation tools
-- Data Science learning resources
-- Cybersecurity learning resources
+Check where a published backlink leads, which words it links, and whether it’s marked nofollow, sponsored, or UGC.
 
-## 🌐 Find Me Online
+[Try the verifier](https://alokblog.com/tools/backlink-placement-verifier/) · [View source](https://github.com/alok-vibe-code/backlink-placement-verifier)
 
-- **Personal Blog:** [alokblog.com](https://alokblog.com/)
-- **LinkedIn:** [linkedin.com/in/alokrokz007](https://www.linkedin.com/in/alokrokz007/)
-- **Titan Codes:** [titancodes.com](https://titancodes.com/)
-- **GitHub Organization:** [Titan-Codes-Official](https://github.com/Titan-Codes-Official)
+### Internal Link Opportunity Finder
 
-## 🤝 Open to Collaboration
+Find existing articles that could link to a page on your site and see which passage to review.
 
-I'm interested in connecting with people working on:
+[Try the finder](https://alokblog.com/tools/internal-link-opportunity-finder/) · [View source](https://github.com/alok-vibe-code/internal-link-opportunity-finder)
 
-- AI and automation
-- Agentic AI
-- Open-source projects
-- SEO tooling
-- Developer resources
-- Data and AI education
+[Browse all free SEO tools](https://alokblog.com/tools/), including Bulk Domain Checker.
 
-Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/alokrokz007/) or explore my work here on GitHub.
+## AI-assisted development
+
+### How I built my WordPress portfolio with Codex
+
+I used Codex to build AlokBlog, my WordPress portfolio and home for my SEO tools. I wrote about how I went from planning the site to publishing it.
+
+[Read the case study on Titan Codes](https://titancodes.com/blog/ai-website-development-with-codex/)
+
+<details>
+<summary>How I built it</summary>
+
+1. Defined what the site needed to do and mapped its pages before building.
+2. Used Codex to build a lightweight WordPress theme and make key sections editable in WordPress.
+3. Tested the site locally, using screenshots to refine the layout before deploying it to Hostinger.
+
+</details>
+
+I also curate [Awesome Agentic AI](https://github.com/Titan-Codes-Official/awesome-agentic-ai), a collection of agent frameworks, tutorials, and hands-on projects.
+
+## Find me online
+
+[AlokBlog](https://alokblog.com/) · [LinkedIn](https://www.linkedin.com/in/alokrokz007/) · [Titan Codes](https://titancodes.com/)
